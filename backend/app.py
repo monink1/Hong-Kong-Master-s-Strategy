@@ -24,7 +24,7 @@ DB_CONFIG = {
     'port': int(os.getenv('MYSQL_PORT', 3306)),
     'user': os.getenv('MYSQL_USER', 'root'),
     'password': os.getenv('MYSQL_PASSWORD', '123456'),
-    'database': os.getenv('MYSQL_DB', 'mysql_life')  # 确保与 docker-compose 中的数据库名一致
+    'database': os.getenv('MYSQL_DB', 'mysql-life')  # 确保与 docker-compose 中的数据库名一致
 }
 
 

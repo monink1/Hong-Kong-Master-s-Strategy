@@ -25,7 +25,7 @@ services:
 
   # 2. 后端服务（核心修复：数据库配置与MySQL服务对齐）
   backend-test:
-    build: D:\lifeway\backend  # 你的后端代码实际路径（不要改）
+    build: E:\node\lifeway\backend  # 你的后端代码实际路径（不要改）
     container_name: backend
     ports:
       - "5000:5000"  # 后端接口端口（宿主机访问用localhost:5000）
@@ -39,13 +39,13 @@ services:
       MYSQL_PORT: 3306             # 容器内MySQL端口（不是宿主机的3308）
       MYSQL_USER: root             # 数据库用户名（与MySQL一致）
       MYSQL_PASSWORD: 123456       # 数据库密码（与MySQL的MYSQL_ROOT_PASSWORD一致）
-      MYSQL_DB: mysql_life         # 要连接的数据库名（与MySQL的MYSQL_DATABASE一致）
+      MYSQL_DB: mysql-life         # 要连接的数据库名（与MySQL的MYSQL_DATABASE一致）
     networks:
       - app-network  # 与MySQL同网络，确保能通信
 
   # 3. 前端服务（修复：确保依赖后端启动，且网络互通）
   frontend-test:
-    build: D:\lifeway\frontend  # 你的前端代码实际路径（不要改）
+    build: E:\node\lifeway\frontend  # 你的前端代码实际路径（不要改）
     container_name: frontend
     ports:
       - "8080:80"  # 前端访问端口（宿主机访问用localhost:8080）
